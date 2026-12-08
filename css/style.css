@@ -1,0 +1,79 @@
+body{
+    background-color: #161B1B;
+    font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+header{
+    display: flex;
+    background: linear-gradient(#161B1B ,#222b2b);
+}
+.logo{
+  font-size: 48px;
+  background: -webkit-linear-gradient(#2D4841, #339989);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+.navigatie{
+    display: none;
+}
+.hoofd-title{
+    font-size: 48px;
+  background: -webkit-linear-gradient(#2D4841, #1e7265);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.foto-van-mij{
+    background-color: aqua;
+    margin: 0% 20%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 40px;
+}
+.foto-van-mij>img{
+    width: 60%;
+    height: 60%;
+    align-self: center;
+}
+.foto-van-mij>p{
+    width: 80%;
+    margin: 0% 20%;
+    align-self: center;
+    font-size: 24px;
+}
+.tekst-code{
+    margin: 0% 20%;
+    height: 640px;
+    background-color: rgb(4, 25, 18);
+}
+.tekst-code>p{
+    color: white;
+     font-family: "JetBrains Mono", monospace;
+}
+.lijn-nummer{
+    color: #858585;
+    margin-right: 20px;
+}
+.variablen{
+    color: rgb(21, 71, 146);
+}
+.variablen-namen{
+    color: rgb(18, 169, 195);
+}
+.light-groen{
+    color: rgb(129, 245, 21);
+}
+.donker-groen{
+    color: green;
+}
+.donker-cyan{
+    color: rgba(24, 150, 112, 0.873);
+}
+.oranje{
+    color: rgb(182, 113, 10);
+}
+.licht-blauw{
+    color: rgb(39, 185, 168);
+}
